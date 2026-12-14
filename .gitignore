@@ -1,0 +1,8 @@
+.build-prompt.txt
+.improve-prompt.txt
+.fix-prompt.txt
+.fix2-prompt.txt
+.fix3-prompt.txt
+out/
+out2/
+out*/
